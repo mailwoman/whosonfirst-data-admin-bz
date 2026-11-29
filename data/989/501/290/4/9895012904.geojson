@@ -9,7 +9,19 @@
     "geom:bbox":"-88.63744,17.26091,-88.63744,17.26091",
     "geom:latitude":17.26091,
     "geom:longitude":-88.63744,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Franks Eddy",
+    "gn:country_code":"BZ",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3582081,
+    "gn:latitude":17.26091,
+    "gn:longitude":-88.63744,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"Franks Eddy",
     "gn:population":659,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669323 (Cayo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3582081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3582081"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012904,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Franks Eddy",
     "wof:parent_id":85669323,
     "wof:placetype":"locality",

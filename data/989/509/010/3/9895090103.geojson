@@ -9,7 +9,19 @@
     "geom:bbox":"-89.15252,17.02351,-89.15252,17.02351",
     "geom:latitude":17.02351,
     "geom:longitude":-89.15252,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"El Arenal",
+    "gn:country_code":"BZ",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3582742,
+    "gn:latitude":17.02351,
+    "gn:longitude":-89.15252,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"El Arenal",
     "gn:population":945,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669323 (Cayo), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3582742: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3582742"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895090103,
-    "wof:lastmodified":1795746199,
+    "wof:lastmodified":1795932390,
     "wof:name":"El Arenal",
     "wof:parent_id":85669323,
     "wof:placetype":"locality",

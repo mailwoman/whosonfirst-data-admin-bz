@@ -9,7 +9,19 @@
     "geom:bbox":"-88.71922,17.75224,-88.71922,17.75224",
     "geom:latitude":17.75224,
     "geom:longitude":-88.71922,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Indian Creek",
+    "gn:country_code":"BZ",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286649,
+    "gn:latitude":17.75224,
+    "gn:longitude":-88.71922,
+    "gn:modification_date":"2025-04-13",
+    "gn:name":"Indian Creek",
     "gn:population":1080,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669331 (Orange Walk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286649: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286649"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012911,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Indian Creek",
     "wof:parent_id":85669331,
     "wof:placetype":"locality",

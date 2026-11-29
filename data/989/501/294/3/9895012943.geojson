@@ -9,7 +9,19 @@
     "geom:bbox":"-88.62452,16.47194,-88.62452,16.47194",
     "geom:latitude":16.47194,
     "geom:longitude":-88.62452,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Bladen",
+    "gn:country_code":"BZ",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286767,
+    "gn:latitude":16.47194,
+    "gn:longitude":-88.62452,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Bladen",
     "gn:population":766,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669343 (Toledo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286767: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286767"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012943,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Bladen",
     "wof:parent_id":85669343,
     "wof:placetype":"locality",

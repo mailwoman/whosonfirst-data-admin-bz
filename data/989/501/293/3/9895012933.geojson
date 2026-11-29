@@ -9,7 +9,19 @@
     "geom:bbox":"-88.31251,17.00265,-88.31251,17.00265",
     "geom:latitude":17.00265,
     "geom:longitude":-88.31251,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Hope Creek",
+    "gn:country_code":"BZ",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286724,
+    "gn:latitude":17.00265,
+    "gn:longitude":-88.31251,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"Hope Creek",
     "gn:population":1244,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669337 (Stann Creek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286724"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012933,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Hope Creek",
     "wof:parent_id":85669337,
     "wof:placetype":"locality",

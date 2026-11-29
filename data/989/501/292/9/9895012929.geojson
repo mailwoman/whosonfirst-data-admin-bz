@@ -9,7 +9,19 @@
     "geom:bbox":"-88.98953,17.28848,-88.98953,17.28848",
     "geom:latitude":17.28848,
     "geom:longitude":-88.98953,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Selena",
+    "gn:country_code":"BZ",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286693,
+    "gn:latitude":17.28848,
+    "gn:longitude":-88.98953,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"Selena",
     "gn:population":435,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669323 (Cayo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286693"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012929,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Selena",
     "wof:parent_id":85669323,
     "wof:placetype":"locality",
