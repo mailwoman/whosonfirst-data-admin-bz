@@ -9,7 +9,19 @@
     "geom:bbox":"-88.91478,17.15841,-88.91478,17.15841",
     "geom:latitude":17.15841,
     "geom:longitude":-88.91478,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Lower Barton Creek",
+    "gn:country_code":"BZ",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286690,
+    "gn:latitude":17.15841,
+    "gn:longitude":-88.91478,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"Lower Barton Creek",
     "gn:population":518,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669323 (Cayo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286690"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012926,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Lower Barton Creek",
     "wof:parent_id":85669323,
     "wof:placetype":"locality",

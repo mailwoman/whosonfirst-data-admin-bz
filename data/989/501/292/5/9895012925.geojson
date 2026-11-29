@@ -9,7 +9,19 @@
     "geom:bbox":"-89.01153,17.32374,-89.01153,17.32374",
     "geom:latitude":17.32374,
     "geom:longitude":-89.01153,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Los Tambos",
+    "gn:country_code":"BZ",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286689,
+    "gn:latitude":17.32374,
+    "gn:longitude":-89.01153,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"Los Tambos",
     "gn:population":715,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669323 (Cayo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286689: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286689"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012925,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Los Tambos",
     "wof:parent_id":85669323,
     "wof:placetype":"locality",

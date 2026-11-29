@@ -9,7 +9,19 @@
     "geom:bbox":"-88.36667,17.68333,-88.36667,17.68333",
     "geom:latitude":17.68333,
     "geom:longitude":-88.36667,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Boston",
+    "gn:country_code":"BZ",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3582555,
+    "gn:latitude":17.68333,
+    "gn:longitude":-88.36667,
+    "gn:modification_date":"2025-04-13",
+    "gn:name":"Boston",
     "gn:population":166,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669321 (Belize), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3582555: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3582555"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012906,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Boston",
     "wof:parent_id":85669321,
     "wof:placetype":"locality",

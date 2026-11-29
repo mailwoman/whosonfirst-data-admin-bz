@@ -9,6 +9,18 @@
     "geom:bbox":"-87.9783,17.90109,-87.9783,17.90109",
     "geom:latitude":17.90109,
     "geom:longitude":-87.9783,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Sao Pedro",
+    "gn:country_code":"BZ",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13535828,
+    "gn:latitude":17.90109,
+    "gn:longitude":-87.9783,
+    "gn:modification_date":"2025-11-14",
+    "gn:name":"S\u00e3o Pedro",
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669327 (Corozal), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13535828: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13535828"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090104,
-    "wof:lastmodified":1795746199,
+    "wof:lastmodified":1795932390,
     "wof:name":"S\u00e3o Pedro",
     "wof:parent_id":85669327,
     "wof:placetype":"locality",

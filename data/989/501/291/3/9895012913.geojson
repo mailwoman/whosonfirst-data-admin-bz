@@ -9,7 +9,19 @@
     "geom:bbox":"-88.38441,17.97035,-88.38441,17.97035",
     "geom:latitude":17.97035,
     "geom:longitude":-88.38441,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Santa Martha",
+    "gn:country_code":"BZ",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286651,
+    "gn:latitude":17.97035,
+    "gn:longitude":-88.38441,
+    "gn:modification_date":"2025-04-13",
+    "gn:name":"Santa Martha",
     "gn:population":719,
+    "gn:timezone":"America/Belize",
     "iso:country":"BZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669331 (Orange Walk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286651"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012913,
-    "wof:lastmodified":1795735111,
+    "wof:lastmodified":1795932390,
     "wof:name":"Santa Martha",
     "wof:parent_id":85669331,
     "wof:placetype":"locality",
